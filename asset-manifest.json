@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Sukhpreet-2004/COMP2156/static/css/main.27ca76a1.css",
+    "main.js": "/Sukhpreet-2004/COMP2156/static/js/main.b70d3f30.js",
+    "static/js/453.587ded94.chunk.js": "/Sukhpreet-2004/COMP2156/static/js/453.587ded94.chunk.js",
+    "index.html": "/Sukhpreet-2004/COMP2156/index.html",
+    "main.27ca76a1.css.map": "/Sukhpreet-2004/COMP2156/static/css/main.27ca76a1.css.map",
+    "main.b70d3f30.js.map": "/Sukhpreet-2004/COMP2156/static/js/main.b70d3f30.js.map",
+    "453.587ded94.chunk.js.map": "/Sukhpreet-2004/COMP2156/static/js/453.587ded94.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.27ca76a1.css",
+    "static/js/main.b70d3f30.js"
+  ]
+}
